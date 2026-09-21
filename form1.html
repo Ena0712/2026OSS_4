@@ -1,13 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
     <form>
-        <input type="text" id="username">
+        <label for="name">name:</label><br>
+        <input type="text" name="name"><br>
+
+
+        <label for="adult">Are you adult?</label><br>
+        <input type="radio" id="adult1" name="adult1" value="yes">
+        <label for="yes">Yes</label><br>
+        <input type="radio" id="adult2" name="adult2" value="no">
+        <label for="no">No</label><br>
+
+        <label for="hobby">What is your hobby?</label><br>
+        <input type="checkbox" id="hobby1" name="hobby1" value="Drawing">
+        <label for="hobby1"> Drawing</label><br>
+        <input type="checkbox" id="hobby2" name="hobby2" value="ListenMusic">
+        <label for="hobby2"> Listening music</label><br>
+        <input type="checkbox" id="hobby3" name="hobby3" value="Cooking">
+        <label for="hobby3"> Cooking</label><br>
+
+        <input type="date">
+        <select></select>
+        <textarea></textarea>
     </form>
 </body>
+
 </html>
