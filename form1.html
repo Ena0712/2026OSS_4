@@ -4,14 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Introduction</title>
 </head>
 
 <body>
     <form>
-        <label for="name">name:</label><br>
-        <input type="text" id="name" name="name"><br><br>
-
+        <fieldset>
+            <legend>Personalia:</legend>
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname"><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname"><br><br>
+            <input type="submit" value="Submit">
+        </fieldset><br>
 
         <label for="adult">What is your gender?</label><br>
         <input type="radio" id="woman" name="womwomanen" value="woman">
@@ -35,15 +40,22 @@
             <option value="student">Student</option>
             <option value="officer">Officer</option>
             <option value="educatior">Educatior</option>
-            <option value="audi">Audi</option>
+            <option value="else">Else</option>
         </select><br><br>
 
-        <textarea></textarea><br><br>
+        <textarea id="introsuction" placeholder="자기 소개(최대 300자)" maxlength="300"></textarea><br><br>
 
-        <fieldset></fieldset><br><br>
-        <legend></legend><br><br>
-        <optgroup></optgroup><br>
+        <label for="color">What is your favorite color?</label><br>
         <input type="color"><br><br>
+
+        <label for="browser">Choose your browser from the list:</label><br>
+        <input list="browsers" name="browser" id="browser">
+
+        <datalist id="browsers">
+            <option value="Edge">
+            <option value="Chrome">
+            <option value="Safari">
+        </datalist><br><br>
 
         <input type="submit" value="Submit">
     </form>
